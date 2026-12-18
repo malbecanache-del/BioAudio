@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BioAudio</string>
+    <string name="accessibility_description">Reconoce Volumen + para repetir y Volumen − para avanzar en BioAudio. No recopila ni transmite datos.</string>
+</resources>
